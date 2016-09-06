@@ -4,8 +4,8 @@ Module Manager is Recommended as it makes it easier to modify parts with the req
 
 Deleting the following files is recommended to refresh parts if using LBP or SMMarine already
 
-*[KSPRoot]PartDatabase.cfg
-*[KSPRoot]\GameData\ModuleManager.ConfigCache
+ *  [KSPRoot]PartDatabase.cfg
+ *  [KSPRoot]\GameData\ModuleManager.ConfigCache
 
 Example Module Manager Patch to Update Parts
 
