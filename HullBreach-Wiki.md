@@ -2,6 +2,11 @@
 
 Module Manager is Recommended as it makes it easier to modify parts with the required fields
 
+Deleting the following files is recommended to refresh parts if using LBP or SMMarine already
+
+*[KSPRoot]PartDatabase.cfg
+*[KSPRoot]\GameData\ModuleManager.ConfigCache
+
 Example Module Manager Patch to Update Parts
 
 Recommended for Hull or large parts
