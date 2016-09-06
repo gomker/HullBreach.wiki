@@ -4,7 +4,7 @@ Module Manager is Recommended as it makes it easier to modify parts with the req
 
 Example Module Manager Patch to Update Parts
 Recommended for Hull or large parts
-`@PART[YourPartName]
+``@PART[YourPartName]
      Module
      {
        name = ModuleHullBreach
@@ -24,10 +24,8 @@ Recommended for Hull or large parts
      {
       name = SeaWater
       amount = 0
-      maxAmount = 2000000
-
-     }
-
+      maxAmount = 2000000    
+}
 `
 Recommended for Non-Hull parts, towers, smaller parts that would not take on water
 
