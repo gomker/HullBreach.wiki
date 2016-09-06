@@ -26,10 +26,10 @@ Recommended for Hull or large parts
       amount = 0
       maxAmount = 2000000    
 }
-`
+``
 Recommended for Non-Hull parts, towers, smaller parts that would not take on water
 
-`@PART[YourPartName]
+``@PART[YourPartName]
      Module
      {
        name = ModuleHullBreach
