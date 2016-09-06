@@ -3,8 +3,10 @@
 Module Manager is Recommended as it makes it easier to modify parts with the required fields
 
 Example Module Manager Patch to Update Parts
+
 Recommended for Hull or large parts
-    @PART[YourPartName]
+
+     @PART[YourPartName]
          Module
          {
            name = ModuleHullBreach
